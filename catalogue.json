@@ -1,13 +1,13 @@
 {
   "page": "appli",
   "titre": "ÉléaCPro",
-  "misAJour": "2026-12-18T19:24:43.919Z",
+  "misAJour": "2026-12-18T19:54:55.940Z",
   "applis": [
     {
       "id": "eleacpro",
       "nom": "ÉléaCPro",
       "version": "V9",
-      "date": "14/12/2026",
+      "date": "18/12/2026",
       "description": "Lire les TP numériques rendus sur ÉLÉA et remplir les grilles C-PRO.",
       "nouveautes": "",
       "logo": "logo.svg",
@@ -15,6 +15,10 @@
         "windows": {
           "url": "https://github.com/jeromeolivierrousseau/eleacpro/releases/download/v9/eleacpro-v9-windows.exe",
           "taille": 102093247
+        },
+        "mac": {
+          "url": "https://github.com/jeromeolivierrousseau/eleacpro/releases/download/v9/eleacpro-v9-mac.dmg",
+          "taille": 228568312
         }
       }
     }

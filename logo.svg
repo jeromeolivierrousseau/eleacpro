@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="#ffffff"/>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="none" stroke="#e6d8f2" stroke-width="14"/>
+  <text x="256" y="232" text-anchor="middle" font-family="'Arial Rounded MT Bold',Verdana,Arial,sans-serif" font-weight="bold" font-size="170" fill="#7030a0" textLength="360" lengthAdjust="spacingAndGlyphs">Éléa</text>
+  <text x="256" y="378" text-anchor="middle" font-family="'Arial Rounded MT Bold',Verdana,Arial,sans-serif" font-weight="bold" font-size="140" fill="#f2910d" textLength="360" lengthAdjust="spacingAndGlyphs">CPro</text>
+  <g transform="translate(116,420)"><rect width="40" height="22" rx="4" fill="#aaaaaa"/><rect x="48" width="40" height="22" rx="4" fill="#1d9ea8"/><rect x="96" width="40" height="22" rx="4" fill="#e52e51"/><rect x="144" width="40" height="22" rx="4" fill="#f2910d"/><rect x="192" width="40" height="22" rx="4" fill="#b8cc6b"/><rect x="240" width="40" height="22" rx="4" fill="#95aa3d"/></g>
+</svg>
